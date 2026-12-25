@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "youtube-channel-analyst",
+  "displayName": "YouTube Channel Analyst",
+  "version": "1.0.0",
+  "description": "Analyze a YouTube channel from its public page and get an Arabic report plus three prioritized recommendations. No API key, no paid service.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online", "url": "https://www.mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/youtube-channel-analyst",
+  "license": "MIT",
+  "keywords": ["youtube", "channel analysis", "youtube analytics", "تحليل قناة يوتيوب", "مشتركين", "مشاهدات", "content strategy"]
+}
