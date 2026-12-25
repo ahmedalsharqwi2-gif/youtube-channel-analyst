@@ -1,0 +1,13 @@
+{
+  "name": "youtube-channel-analyst",
+  "version": "1.0.0",
+  "description": "Analyze a YouTube channel from its public page: subscribers, views, average per video, last 10 videos, growth trend and three prioritized recommendations in Arabic. No API key, no paid service.",
+  "author": {"name": "Ahmed Alsharqwi", "email": "info@mongezai.online"},
+  "homepage": "https://www.mongezai.online",
+  "repository": "https://github.com/ahmedalsharqwi2-gif/youtube-channel-analyst",
+  "license": "MIT",
+  "keywords": ["youtube", "youtube-analysis", "channel-audit", "arabic", "content-strategy"],
+  "logo": "assets/logo.svg",
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
