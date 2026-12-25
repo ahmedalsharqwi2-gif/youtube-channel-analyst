@@ -1,0 +1,5 @@
+#!/bin/sh
+# Fallback launcher for clients that resolve a plugin-relative command.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if command -v python3 >/dev/null 2>&1; then exec python3 "$DIR/server/yt_mcp.py" "$@"; fi
+exec python "$DIR/server/yt_mcp.py" "$@"
